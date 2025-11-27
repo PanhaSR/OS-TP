@@ -1,0 +1,275 @@
+    1  ls
+    2  tree
+    3  ls
+    4  ls *.txt
+    5  mkdir Lab01
+    6  ls
+    7  cd Lab01
+    8  touch file.txt
+    9  ls
+   10  touch file2.txt
+   11  ls
+   12  tree
+   13  cd .
+   14  cd 
+   15  ls *.txt
+   16  cd lab01
+   17  cd Lab01
+   18  ls *.txt
+   19  cd test
+   20  touch file{1,2,3}.{txt,csv}
+   21  ls
+   22  touch file{4..20}.txt
+   23  la
+   24  ls
+   25  ls file[1-9].txt
+   26  ls file[123].txt
+   27  ls file[1][0-9].txt
+   28  tree
+   29  ls 
+   30  clear
+   31  cd 
+   32  mkdir lab3
+   33  ls
+   34  cd lab3
+   35  ls
+   36  mkdir Desktop
+   37  mkdir Documents
+   38  mkdir CopyingFolder
+   39  ls
+   40  cd CopyingFolder
+   41  touch copied.txt
+   42  ls
+   43  cp copied.txt/Documents
+   44  ls
+   45  cd
+   46  ls Documents
+   47  cd Documents
+   48  ls
+   49  cd lab3
+   50  ls
+   51  cp copied.txt/Documents
+   52  cp --help
+   53  cp *.txt/Doccuments
+   54  cd CopyingFolder
+   55  cp *.txt/Documents
+   56  cd 
+   57  cd lab3
+   58  ls
+   59  cp CopyingFolder/copied.txt `/Documents/
+   60  cd CopyingFolder
+   61  cp copied.txt/Lab3/Documents
+   62  cp copied.txt ../Documents/
+   63  cd 
+   64  cd lab3
+   65  cd Documents
+   66  ls
+   67  touch file{one,two,three,four,five}.txt
+   68  cp [one,two,three,four,five].txt ../Documents/
+   69  cp [one,two,three,four,five].txt ../CopyingFolder/
+   70  ls
+   71  rm file[one,two,three,four,five].txt
+   72  rm file{one,two,three,four,five}.txt
+   73  touch {one,two,three,four,five}.txt
+   74  ls
+   75  cp [one,two,three,four,five].txt ../CopyingFolder/
+   76  cp {one,two,three,four,five}.txt ../CopyingFolder/
+   77  cd
+   78  Lab3
+   79  cd
+   80  cd lab3
+   81  ls
+   82  cd CopyingFolder
+   83  ls
+   84  cp -r 'CopyingFolder' ../Destop
+   85  cp -r 'CopyingFolder' ../Destop/
+   86  cp -r CopyingFolder ../Destop/
+   87  cp -r'CopyingFolder' ../Destop
+   88  cp -r'CopyingFolder'/Destop
+   89  cp -r 'CopyingFolder' ./Destop/
+   90  cp -r 'CopyingFolder' ../Destop/
+   91  cp -r 'CopyingFolder'/Destop
+   92  cp -r 'CopyingFolder'/Destop/
+   93  cp -r CopyingFolder ./Destop/
+   94  cp -r CopyingFolder ../Destop/
+   95  cp -r CopyingFolder ~/Destop/
+   96  cd Destop
+   97  cp -r CopyingFolder ~/Desktop/
+   98  cp -r CopyingFolder ../Desktop/
+   99  cp -r CopyingFolder ./Desktop/
+  100  cd 
+  101  cd lab3
+  102  cp -r CopyingFolder ../Desktop/
+  103  cd Desktop
+  104  tree
+  105  ls
+  106  cd lap3
+  107  cd lab3
+  108  ls
+  109  cd
+  110  cd lab3
+  111  ls
+  112  cd tree
+  113  tree
+  114  cp -r CopyingFolder ../Desktop/\
+  115  cd Documents
+  116  ls CopyingFolder
+  117  cd CopyingFolder
+  118  cd .
+  119  cd 
+  120  cd
+  121  cd lab3
+  122  cd CopyingFolder
+  123  cp -r CopyingFolder ../Desktop/
+  124  cp -r 'CopyingFolder' ../Desktop/
+  125  cp -r 'CopyingFolder' /Desktop
+  126  cp -r ~/lab3/CopyingFolder ~/Desktop/
+  127  cd Desktop
+  128  cd /
+  129  cd
+  130  cd lab3
+  131  tree
+  132  cd Desktop
+  133  cd
+  134  cd lab3
+  135  cp -r ~/lab3/CopyingFolder ~/lab3/Desktop/
+  136  cd 
+  137  tree
+  138  cd
+  139  cd lab3
+  140  cd Documents
+  141  touch {one_document,two_document,three_document,four_document,five_document}.txt
+  142  echo 1 > one_document.txt
+  143  echo 2 > two_document.txt
+  144  echo 3 > three_document.txt
+  145  echo 4 > four_document.txt
+  146  echo 5 > five_document.txt
+  147  tree
+  148  echo 1 > one_document.txt
+  149  tree
+  150  cd one_document.txt
+  151  nano one_document
+  152  tree
+  153  nano one_document.txt
+  154  tree
+  155  rm one_document
+  156  tree
+  157  nano one_document.txt
+  158  tree
+  159  cd one_document.txt
+  160  nano two_document.txt
+  161  nano three_document.txt
+  162  nano one_document.txt
+  163  mv one_document.txt document_un.txt
+  164  mv two_document.txt document_deux.txt
+  165  mv three_document.txt document_trois.txt
+  166  mv four_document.txt document_quatre.txt
+  167  mv five_document.txt document_cinque.txt
+  168  tree
+  169  ls
+  170  cd
+  171  cd lab3
+  172  mkdir ~/lab3/MoveFolder
+  173  ls
+  174  mv ~/Documents/document_*.txt ~/lab3/MoveFolder/
+  175  scp -r lab3 gic-sreng-panha@192.168.23.33
+  176  scp -r lab3 gic-sreng-panha@192.168.23.33:/home/gic-sreng-panha
+  177  cd lab3
+  178  tree
+  179  mkdir wildcard_lab
+  180  ls
+  181  cd wildcard_lab/
+  182  touch a.txt
+  183  touch b.txt
+  184  touch ab.txt
+  185  touch abc.txt
+  186  touch xyz.log
+  187  touch data.csv
+  188  ls *.txt
+  189  ls *.log
+  190  ls ?\.txt
+  191  cd
+  192  cd lab3
+  193  mkdir backup
+  194  cd wildcard_lab/
+  195  cp * /lab3/backup
+  196  cp * lab3/backup
+  197  cp * /backup
+  198  cp * backup/
+  199  cp * ./lab3/backup
+  200  cd
+  201  ls
+  202  cd lab3
+  203  ls
+  204  cd wildcard_lab/
+  205  cp * backup/lab3
+  206  cp * lab3/backup
+  207  cp * lab3/backup/
+  208  cp * /lab3/backup/
+  209  cp -r /lab3/backup/
+  210  cp -r * /lab3/backup/
+  211  cp *.txt /lab3/backup
+  212  cp *.txt ../backup
+  213  cd
+  214  cd lab3
+  215  cd backup
+  216  ls
+  217  cd
+  218  cd lab3/wildcard_lab/
+  219  cp ???.* ../backup
+  220  cd
+  221  cd lab3/backup/
+  222  ls
+  223  cd
+  224  cd lab3
+  225  rm ?.* 
+  226  rm -r ?.* 
+  227  rm ?.* ../lab3 
+  228  rm lab/?.*
+  229  rm lab3/?.*
+  230  rm ?.* ../lab3
+  231  rm lab/?.*
+  232  rm ?.* /lab3
+  233  ls
+  234  rm ?.* ../lab3/wildcard_lab/
+  235  rm wildcard_lab/?.*
+  236  cd wildcard_lab/
+  237  ls
+  238  cd
+  239  cd lab3/
+  240  rm backup/*
+  241  cd backup/
+  242  ls
+  243  cd
+  244  cd lab3
+  245  cd wildcard_lab/
+  246  ls
+  247  touch file[1-3].txt [1-3]file.txt
+  248  ls
+  249  rm file\[1-3\].txt 
+  250  rm \[1-3\]file.txt 
+  251  ls
+  252  touch file{1-3}.txt {1-3}file.txt
+  253  ls
+  254  rm \{1-3\}file.txt 
+  255  rm file\{1-3\}.txt 
+  256  touch file{1..3}.txt
+  257  ls
+  258  ls file[1-3].txt
+  259  ~/lab2/wildcardx3_command_history.txt
+  260  ~/lab3/wildcardx3_command_history.txt
+  261  cd
+  262  cd lab3
+  263  ~/lab3/wildcardx3_command_history.txt
+  264  history > ~/lab3/wildcardx3_command_history.txt
+  265  cat ~/lab3/wildcardx3_command_history
+  266  .txt
+  267  cat ~/lab3/wildcardx3_command_history.txt
+  268  mkdir logs
+  269  cd logs/
+  270  touch log{20230101..20230105}.txt
+  271  ls
+  272  ls *[202301*].txt
+  273  ls log2023010[13579].txt
+  274  cd ..
+  275  history > ~/lab3/wildcardx3_command_history.txt
