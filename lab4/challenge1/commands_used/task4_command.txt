@@ -1,0 +1,50 @@
+  375  ls
+  376  cd original_log/
+  377  ls
+  378  cd ..
+  379  cat *.log | wc -l >> analysis/task1_basic_stat.txt 
+  380  cat original_log/*.log | wc -l >> analysis/task1_basic_stat.txt 
+  381  head -n 5 original_log/access.log >> analysis/task1_basic_stat.txt 
+  382  tail -n 5 original_log/access.log >> analysis/task1_basic_stat.txt 
+  383  history | tail -n 50 > commands_used/task1_command.txt
+  384  cd ..
+  385  tree
+  386  cd challenge1/
+  387  find original_log/"*401|*403" | wc -l
+  388  find original_log/"401|403" | wc -l
+  389  greb -E "401 | 403" original_log/access.log > analysis/task2_failed_login.txt
+  390  grep -E "401 | 403" original_log/access.log > analysis/task2_failed_login.txt
+  391  grep "POST / login" original_log/access.log | grep -E "401 | 403"
+  392  grep "POST / login" original_log/access.log | grep -E "401 | 403" > analysis/task2_failed_login.txt 
+  393  cd analysis/
+  394  ls
+  395  rm task2_failed_login.txt 
+  396  ls
+  397  cd ..
+  398  greb -E "401 | 403" original_log/access.log > analysis/task2_failed_login.txt
+  399  grep -E "401 | 403" original_log/access.log > analysis/task2_failed_login.txt
+  400  grep -E "401 | 403" original_log/access.log | qwk '{print $1}' | sort | uniq > analysis/task2_failed_login.txt 
+  401  grep -E "401 | 403" original_log/access.log | awk '{print $1}' | sort | uniq > analysis/task2_failed_login.txt 
+  402  grep -E "401 | 403" original_log/access.log | awk '{print $1}' | sort | uniq -c | sort -nr >> analysis/task2_failed_login.txt 
+  403  history | tail -n 50 >> commands_used/task2_command.txt
+  404  cd ..
+  405  tree
+  406  cd challenge1/
+  407  grep -E "bot|scan| exploit|curl|wget" original_log/access.log >> analysis/task3_suspicious_agents.txt
+  408  grep -E "/wp-admin|/admin|/.git" original_log/access.log >> analysis/task3_suspicious_agents.txt 
+  409  grep -E "?cmd=" original_log/access.log >> analysis/task3_suspicious_agents.txt 
+  410  grep -E "\?cmd=" original_log/access.log >> analysis/task3_suspicious_agents.txt 
+  411  history | tail -n >> commands_used/task3_command.txt
+  412  history | tail -n 50 >> commands_used/task3_command.txt
+  413  cd  ..
+  414  tree
+  415  cd challenge1/
+  416  awk '{print $1}' original_log/access.log | sort | uniq -c | sort - nr | head -5 >> analysis/attack_patterns.txt
+  417  awk '{print $1}' original_log/access.log | sort | uniq -c | sort -nr | head -5 >> analysis/attack_patterns.txt
+  418  awk -F '{print $2}' original_log/access.log | sort | uniq -c | sort -nr >> analysis/attack_patterns.txt 
+  419  awk -F: '{print $2}' original_log/access.log | sort | uniq -c | sort -nr >> analysis/attack_patterns.txt 
+  420  history | tail -n 50 >> commands_used/task3_command.txt
+  421  cd ..
+  422  tree
+  423  history | tail -n 50 >> commands_used/task4_command.txt
+  424  history | tail -n 50 >> challenge1/commands_used/task4_command.txt

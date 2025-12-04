@@ -1,0 +1,50 @@
+  354  ls
+  355  cd challenge1/
+  356  ls
+  357  rm -r analysis/
+  358  ls
+  359  cd original_log/
+  360  ls
+  361  cd ..
+  362  ls
+  363  mkdir analysis
+  364  mkdir commands_used
+  365  ls
+  366  find -name "*.log" | wc -l >> analysis/task1_basic_stat.txt
+  367  cd analysis/
+  368  ls
+  369  cat task1_basic_stat.txt 
+  370  cd ..
+  371  ls
+  372  cd lab4
+  373  ls
+  374  cd challenge1/
+  375  ls
+  376  cd original_log/
+  377  ls
+  378  cd ..
+  379  cat *.log | wc -l >> analysis/task1_basic_stat.txt 
+  380  cat original_log/*.log | wc -l >> analysis/task1_basic_stat.txt 
+  381  head -n 5 original_log/access.log >> analysis/task1_basic_stat.txt 
+  382  tail -n 5 original_log/access.log >> analysis/task1_basic_stat.txt 
+  383  history | tail -n 50 > commands_used/task1_command.txt
+  384  cd ..
+  385  tree
+  386  cd challenge1/
+  387  find original_log/"*401|*403" | wc -l
+  388  find original_log/"401|403" | wc -l
+  389  greb -E "401 | 403" original_log/access.log > analysis/task2_failed_login.txt
+  390  grep -E "401 | 403" original_log/access.log > analysis/task2_failed_login.txt
+  391  grep "POST / login" original_log/access.log | grep -E "401 | 403"
+  392  grep "POST / login" original_log/access.log | grep -E "401 | 403" > analysis/task2_failed_login.txt 
+  393  cd analysis/
+  394  ls
+  395  rm task2_failed_login.txt 
+  396  ls
+  397  cd ..
+  398  greb -E "401 | 403" original_log/access.log > analysis/task2_failed_login.txt
+  399  grep -E "401 | 403" original_log/access.log > analysis/task2_failed_login.txt
+  400  grep -E "401 | 403" original_log/access.log | qwk '{print $1}' | sort | uniq > analysis/task2_failed_login.txt 
+  401  grep -E "401 | 403" original_log/access.log | awk '{print $1}' | sort | uniq > analysis/task2_failed_login.txt 
+  402  grep -E "401 | 403" original_log/access.log | awk '{print $1}' | sort | uniq -c | sort -nr >> analysis/task2_failed_login.txt 
+  403  history | tail -n 50 >> commands_used/task2_command.txt
